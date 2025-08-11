@@ -1,0 +1,8 @@
+{
+  "output_directory": "j:\\popcorn",
+  "quality_preference": "high",
+  "worker_count": 4,
+  "max_retries": 3,
+  "concurrent_downloads": true,
+  "resume_downloads": true
+}
